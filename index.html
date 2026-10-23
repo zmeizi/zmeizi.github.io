@@ -257,6 +257,11 @@
     @media(max-width:740px) {
       .hero-chinese { margin-top: 13px; font-size: 14px; }
     }
+  
+    /* Keep the main navigation visible while scrolling. */
+    .site-header { position: sticky; top: 0; z-index: 1000; background: var(--paper); }
+    html { scroll-padding-top: 105px; }
+    @media (max-width: 740px) { html { scroll-padding-top: 110px; } }
   </style>
 </head>
 <body>
